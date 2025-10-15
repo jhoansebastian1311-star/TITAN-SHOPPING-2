@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es-CO">
+  <head>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="utf-8" />
+    <title>Acerca de &mdash; TITAN SHOPPING</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,700;1,400;1,700&family=Epilogue:ital,wght@0,500;0,700;1,500;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div id="siteWrapper">
+      <header class="header">
+        <div class="header-title"> <a href="index.html"> <img src="images/titan 2.jpg" alt="TITAN SHOPPING Logo" class="header-logo"> </a> </div>
+        <nav class="header-nav">
+          <ul class="header-nav-list">
+            <li class="header-nav-item"><a href="shop.html">Tienda</a></li>
+            <li class="header-nav-item active"><a href="about.html">Acerca de</a></li>
+            <li class="header-nav-item"><a href="ubicacion.html">Ubicación</a></li>
+            <li class="header-nav-item"><a href="contact.html">Contacto</a></li>
+          </ul>
+        </nav>
+      </header>
+      
+      <main class="main-content">
+        <div class="about-hero">
+          <h1 class="section-title">Quiénes somos</h1>
+          <p class="subtitle">La pasión por el estilo y el rendimiento en cada paso que das.</p>
+        </div>
+
+        <div class="about-section fade-in-section">
+          <div class="about-image">
+            <img src="https://images.squarespace-cdn.com/content/v1/688048aa25121876e30b42a2/1753241445502-KIC5HU572LMDKLVOXS3Y/unsplash-image-J2-wAQDckus.jpg" alt="Acerca de TITAN SHOPPING">
+          </div>
+          <div class="about-text">
+            <h3>Nuestra Misión</h3>
+            <p>En TITAN SHOPPING, nos apasiona ofrecerte lo mejor en calzado deportivo. Somos un equipo dedicado a traer para ti los diseños más modernos y cómodos, inspirados en las grandes marcas de la industria como Nike y Adidas. Nuestra misión es proporcionarte productos que se adapten a tu estilo de vida activo, brindándote la confianza y el confort que necesitas, ya sea para tus entrenamientos o para tus días de descanso.</p>
+            <p>Nos especializamos en zapatos deportivos de alta calidad, con un enfoque en la durabilidad, el rendimiento y el estilo. Creemos que cada paso cuenta, y por eso trabajamos con los mejores materiales para garantizar que tu experiencia con nosotros sea siempre satisfactoria.</p>
+          </div>
+        </div>
+
+        <div class="values-section fade-in-section">
+          <h2>Lo que nos Define</h2>
+          <div class="values-grid">
+            <div class="value-card">
+              <h4>Calidad Superior</h4>
+              <p>Seleccionamos solo productos fabricados con los mejores materiales para garantizar durabilidad y confort.</p>
+            </div>
+            <div class="value-card">
+              <h4>Estilo Vanguardista</h4>
+              <p>Mantenemos nuestro catálogo actualizado con las últimas tendencias y los modelos más icónicos del mercado.</p>
+            </div>
+            <div class="value-card">
+              <h4>Confianza y Servicio</h4>
+              <p>Estamos comprometidos con tu satisfacción, ofreciendo un servicio al cliente cercano y eficiente.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-cta-section fade-in-section">
+          <h3>¿Listo para encontrar tu próximo par?</h3>
+          <a href="shop.html" class="btn-primary">Explora nuestra colección</a>
+        </div>
+
+      </main>
+
+      <footer class="footer">
+        <div class="footer-section">
+          <h3>TITAN SHOPPING</h3>
+          <p>Sogamoso-Boyaca<br>Calle 14 12-13 local 104<br><br>jmrp1322@gmail.com<br>(321) 243-8805</p>
+        </div>
+        <div class="footer-section">
+          <h4>Horario</h4>
+          <p>Lunes–Viernes<br>9 a. m. – 8 p. m.</p>
+        </div>
+        <div class="footer-section">
+          <h4>Síguenos</h4>
+          <p>
+            <a href="http://facebook.com" target="_blank">Facebook</a><br>
+            <a href="http://instagram.com" target="_blank">Instagram</a><br>
+            <a href="http://twitter.com" target="_blank">Twitter</a>
+          </p>
+        </div>
+      </footer>
+    </div>
+    
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+          const sections = document.querySelectorAll('.fade-in-section');
+          const observer = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+              }
+            });
+          }, { threshold: 0.1 });
+          sections.forEach(section => { observer.observe(section); });
+        });
+      </script>
+  </body>
+</html>
